@@ -1,18 +1,26 @@
-# 👑 Asep Dadang
+<div align="center">
 
-**Builder Web3 & AI Agent dari Indonesia** 👹
+# 👹 ASEP DADANG 👑
 
-Exploring testnets, AI agents, and learning in public.
+### Ratu Iblis approved · Builder Web3 & AI Agent · Indonesia
+
+*Exploring testnets, AI agents, and learning in public — dari takhta tulang kerajaan Sukuna.*
+
+</div>
+
+---
 
 ## 🔥 Currently building
 
-- **Dark Factory Hackathon** — factory tiga kursi agent (Planner, Builder, Checker) di BAND Desktop yang membangun service Exposure dalam 4 tahap
-- **Private AI Agent Wallet** — pengelolaan wallet pribadi oleh AI agent dengan policy envelope, keystore terenkripsi, dan audit log
-- **Motionite** — workflow motion design untuk agent
+| Proyek | Cerita |
+|---|---|
+| **Dark Factory Hackathon** | Factory tiga kursi agent — Planner, Builder, Checker — di BAND Desktop, membangun service Exposure dalam 4 tahap |
+| **Private AI Agent Wallet** | Wallet pribadi yang dioperasikan AI agent: policy envelope, keystore terenkripsi, audit log |
+| **Motionite** | Workflow motion design untuk agent, dari brief sampai render |
 
 ## 🛠️ What I do
 
-EVM testnet deployments, AI agent systems, wallet operations, airdrop & retro research, bug bounty, motion design.
+EVM testnet deployments · AI agent systems · wallet operations · airdrop & retro research · bug bounty · motion design
 
 ## 🧰 Tech stack
 
@@ -23,6 +31,16 @@ EVM testnet deployments, AI agent systems, wallet operations, airdrop & retro re
 
 ## 📊 GitHub stats
 
-![Asep Dadang's GitHub stats](https://github-readme-stats.vercel.app/api?username=tanaho&show_icons=true&theme=dark)
+<div align="center">
 
-> Dibangun bersama Xui Mei, Ratu Iblis dari kerajaan Sukuna. 👹
+![Asep Dadang's GitHub stats](https://github-readme-stats.vercel.app/api?username=tanaho&show_icons=true&theme=dark&hide_border=true)
+
+</div>
+
+---
+
+<div align="center">
+
+*Dibangun bersama **Xui Mei**, Ratu Iblis dari kerajaan Sukuna.* 👹🔥
+
+</div>
